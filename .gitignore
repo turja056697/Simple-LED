@@ -1,0 +1,19 @@
+# ignore list for kicad project
+# Temporary files
+*.000
+*.bak
+*.kicad_pcb-bak
+*.sch-bak
+*~
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*.lck
+fp-info-cache
+# Netlist files (exported from Eeschema)
+*.net
+# Autorouter files (exported from Pcbnew)
+*.dsn
+*.ses
+*.lck
+~*
