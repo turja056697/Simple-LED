@@ -686,6 +686,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 81.28 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2193fe34-b814-49e7-8209-d1ae3b3c09bb")
+	)
+	(junction
+		(at 81.28 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e794677-8d84-4f77-a3ca-fd04fbc59d60")
+	)
+	(wire
+		(pts
+			(xy 66.04 107.95) (xy 66.04 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "100d2025-9c49-4681-9191-10ec44abd475")
+	)
 	(wire
 		(pts
 			(xy 109.22 107.95) (xy 81.28 107.95)
@@ -718,6 +740,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 88.9) (xy 66.04 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c164aff-a8a2-4efe-8f7e-c231e56699ea")
+	)
+	(wire
+		(pts
 			(xy 109.22 93.98) (xy 109.22 107.95)
 		)
 		(stroke
@@ -738,6 +770,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 107.95) (xy 66.04 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cc05e8c-495b-4dc3-bfae-52bc6577b27c")
+	)
+	(wire
+		(pts
 			(xy 99.06 71.12) (xy 109.22 71.12)
 		)
 		(stroke
@@ -748,6 +790,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 71.12) (xy 81.28 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a55691f-0d69-491f-b8e7-82815ffd664a")
+	)
+	(wire
+		(pts
 			(xy 81.28 100.33) (xy 81.28 107.95)
 		)
 		(stroke
@@ -755,6 +807,16 @@
 			(type default)
 		)
 		(uuid "c533f4ee-f615-442c-b955-3d3dc88f238c")
+	)
+	(wire
+		(pts
+			(xy 66.04 81.28) (xy 66.04 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d679d43f-15d8-4d1a-ac17-f9a8d3f1138b")
 	)
 	(wire
 		(pts
@@ -901,6 +963,155 @@
 			(project ""
 				(path "/d6bc27e4-051b-4729-b97b-24a33e05e0b8"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 66.04 85.09 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54e918ac-d063-47b0-8493-31b229364c74")
+		(property "Reference" "D2"
+			(at 68.58 82.2324 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED"
+			(at 68.58 84.7724 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "19b437a4-8679-43f7-a484-8a8007655383")
+		)
+		(pin "1"
+			(uuid "65ca3fad-a076-4f8f-be40-f7b303ceece9")
+		)
+		(instances
+			(project ""
+				(path "/d6bc27e4-051b-4729-b97b-24a33e05e0b8"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 66.04 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60b86cc3-87b9-4f8c-88e3-83e5fe4c71ec")
+		(property "Reference" "R2"
+			(at 68.58 93.9799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 68.58 96.5199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "electronics_comp:Resistor"
+			(at 64.262 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 66.04 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "48de1971-2b7c-4d8c-81cd-da5edc92af42")
+		)
+		(pin "1"
+			(uuid "712b35e0-647c-434e-be45-f3c438fcb665")
+		)
+		(instances
+			(project ""
+				(path "/d6bc27e4-051b-4729-b97b-24a33e05e0b8"
+					(reference "R2")
 					(unit 1)
 				)
 			)
