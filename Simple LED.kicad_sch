@@ -698,6 +698,18 @@
 		(color 0 0 0 0)
 		(uuid "2e794677-8d84-4f77-a3ca-fd04fbc59d60")
 	)
+	(junction
+		(at 109.22 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68c19bf3-4d80-4a0b-90b9-9b592ead9628")
+	)
+	(junction
+		(at 109.22 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9675fe9-7e88-4ffd-b93f-161f931e2bde")
+	)
 	(wire
 		(pts
 			(xy 66.04 107.95) (xy 66.04 99.06)
@@ -707,6 +719,16 @@
 			(type default)
 		)
 		(uuid "100d2025-9c49-4681-9191-10ec44abd475")
+	)
+	(wire
+		(pts
+			(xy 125.73 107.95) (xy 109.22 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16ea1f2c-8649-478e-9ac3-cfc81d3ce9af")
 	)
 	(wire
 		(pts
@@ -730,6 +752,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 71.12) (xy 125.73 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e8b7f3a-3191-44f9-9b48-accfdd75602a")
+	)
+	(wire
+		(pts
 			(xy 81.28 71.12) (xy 88.9 71.12)
 		)
 		(stroke
@@ -737,6 +769,16 @@
 			(type default)
 		)
 		(uuid "52549c6e-9749-470c-9a56-3f912c95f86c")
+	)
+	(wire
+		(pts
+			(xy 125.73 71.12) (xy 125.73 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b407f72-420c-404f-b715-b079e4c37d61")
 	)
 	(wire
 		(pts
@@ -797,6 +839,16 @@
 			(type default)
 		)
 		(uuid "9a55691f-0d69-491f-b8e7-82815ffd664a")
+	)
+	(wire
+		(pts
+			(xy 125.73 93.98) (xy 125.73 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae17c69a-8cc3-41b7-8932-d8e54709d8e6")
 	)
 	(wire
 		(pts
@@ -1259,6 +1311,76 @@
 			(project ""
 				(path "/d6bc27e4-051b-4729-b97b-24a33e05e0b8"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Battery")
+		(at 125.73 88.9 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7032414-b2e6-4dbb-a3e1-e70a7ccf42ca")
+		(property "Reference" "BT2"
+			(at 129.54 88.2014 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Battery"
+			(at 129.54 90.7414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "electronics_comp:Battery"
+			(at 125.73 90.424 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 90.424 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Multiple-cell battery"
+			(at 125.73 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "962a410f-1477-47c3-9a6c-814712ed071b")
+		)
+		(pin "2"
+			(uuid "484a092a-6ecf-494c-84d2-b8de4b250e3a")
+		)
+		(instances
+			(project ""
+				(path "/d6bc27e4-051b-4729-b97b-24a33e05e0b8"
+					(reference "BT2")
 					(unit 1)
 				)
 			)
